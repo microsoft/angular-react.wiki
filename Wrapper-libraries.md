@@ -5,7 +5,7 @@ Currently we have two such wrapper libraries:
 1. [`@angular-react/fabric`](./Wrapper-libraries:-Fabric.md) - wrapper library for [`office-ui-fabric-react`](https://github.com/OfficeDev/office-ui-fabric-react/)
 2. [`@angular-react/semantic-ui`](./Wrapper-libraries:-Semantic-UI.md) - wrapper library for [`Semantic-UI-React`](https://github.com/Semantic-Org/Semantic-UI-React)
 
-## Idealogy
+## Philosophy
 
 What separates Angular-React from [other wrapper libraries](https://www.npmjs.com/search?q=angular%20react), besides the fact that most solutions in this space are between AngularJS (aka Angular 1.x) and React is that we believe that application developers should focus on what they're already doing - writing Angular apps.
 

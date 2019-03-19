@@ -11,7 +11,7 @@ Wrapper libraries create what's called "wrapper components" around React compone
 
 <!-- copied over from `Architecture:-High-level.md` -- end -->
 
-## Idealogy
+## Philosophy
 
 <!-- copied over from `Wrapper-libraries.md` -- start -->
 
