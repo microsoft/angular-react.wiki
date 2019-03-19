@@ -15,7 +15,9 @@ In addition to what's described in [future directions](./Future-directions.md), 
 
   There is no technical limitation blocking this, and we are open for community feedback and contributions on this as well.
 
+- Explore the _option of_ creating a simple generic wrapper components, similar in nature to what projects like [`react2angular`](https://github.com/coatue-oss/react2angular) offer (but for Angular 2+), to allow easier usage of React components within Angular. These components would not enjoy the benefit of having a more Angular-y API when exposed to apps, but may be sufficient for some use-cases. See [#103](https://github.com/Microsoft/angular-react/issues/103) for more details and follow up.
+
 ## `@angular-react/fabric`
 
-- Add more wrapper components for components in `office-ui-fabric-react`.
-- Create more declarative patterns where applicable ([#3](https://github.com/Microsoft/angular-react/issues/3)).
+- Add more wrapper components for components in `office-ui-fabric-react`
+- Create more declarative patterns where applicable ([#3](https://github.com/Microsoft/angular-react/issues/3))
