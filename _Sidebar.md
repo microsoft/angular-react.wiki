@@ -9,7 +9,7 @@
   - [Semantic UI](./Wrapper-libraries%3A-Semantic-UI)
   - [Authoring](./Wrapper-libraries%3A-Authoring)
   - [ReactWrapperComponent](./Wrapper-libraries%3A-ReactWrapperComponent)
-  - Helper components
+  - [Helper components](./Wrapper-libraries%3A-Helper-components)
     - [ReactContent](./Wrapper-libraries%3A-Helper-components%3A-ReactContent)
     - [ReactTemplate](./Wrapper-libraries%3A-Helper-components%3A-ReactTemplate)
     - [Disguise](./Wrapper-libraries%3A-Helper-components%3A-Disguise)
