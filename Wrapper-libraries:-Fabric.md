@@ -6,7 +6,8 @@ In addition, some components have alternative declarative syntax for things that
 
 ## Docs & Guidelines
 
-- We try to stick to the official [`office-ui-fabric-react`](https://developer.microsoft.com/en-us/fabric/#/components) docs whenever possible, with a few minor changes to fit the Angular conventions:
+- We try to stick to the official [`office-ui-fabric-react`](https://developer.microsoft.com/en-us/fabric/#/components) naming whenever possible, with a few minor changes to fit the Angular conventions:
 	- Any React component (PascalCase-d) is changed to kebab-case, and prefixed with `fab-`. e.g. `MessageBar` -> `fab-message-bar`, `Checkbox` -> `fab-checkbox`.
+	- For any documentation needs - check out the official ones for the React component, and convert the naming according to the above, as needed. Render props are "translated" [as described here](https://github.com/Microsoft/angular-react/wiki/Wrapper-libraries%3A-ReactWrapperComponent#render-props).
 
 - When `office-ui-fabric-react` marks a prop as deprecated, we remove it the next time around we upgrade our dependency on it. We're more harsh with deprecation since the wrapper components are currently authored & maintained completely manually (see [#91](https://github.com/Microsoft/angular-react/issues/91)), and maintaining more props means more manual work.
