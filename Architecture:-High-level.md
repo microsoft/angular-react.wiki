@@ -16,7 +16,7 @@ As you can expect, you need to know Angular and React, and in addition to the re
 Additionally, there are a few concepts that are important to know when dealing with `@angular-react`, and more specifically - `@angular-react/core`:
 
 - `ReactRenderer` - an implementation of Angular's `Renderer2`. This is what drives the whole library and bootstraps the rendering process for each component.
-- `ReactNode` - a container of a specific React component instance, the renderer holds a `Set` of these to keep track of what to render. Note that these only exist for the "root" of the React render tree, [more on that here](https://TODO).
+- `ReactNode` - a container of a specific React component instance, the renderer holds a `Set` of these to keep track of what to render. Note that these only exist for the "root" of the React render tree, [more on that here](../Architecture%3A-Render-flow#reactnode).
 
 There are a few more helper React components that we use
 
