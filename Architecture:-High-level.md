@@ -16,10 +16,10 @@ As you can expect, you need to know Angular and React, and in addition to the re
 Additionally, there are a few concepts that are important to know when dealing with `@angular-react`, and more specifically - `@angular-react/core`:
 
 - `ReactRenderer` - an implementation of Angular's `Renderer2`. This is what drives the whole library and bootstraps the rendering process for each component.
-- `ReactNode` - a container of a specific React component instance, the renderer holds a `Set` of these to keep track of what to render. Note that these only exist for the "root" of the React render tree, [more on that here](./Architecture%3A-Render-flow#reactnode).
+- `ReactNode` - a container of a specific React component instance, the renderer holds a `Set` of these to keep track of what to render. Note that these only exist for the "root" of the React render tree. Read more [here](./Architecture%3A-Render-flow#reactnode).
 
 There are a few more helper React components that we use
 
 - `ReactContent` - a React component used for projecting `<ng-content>` inside React components.
 - `ReactTemplate` - a React component used for projecting `<ng-template>`/`TemplateRef` inside React components.
-- `Disguise` - a React components used when a React component has a strict parent-child relationship (e.g. checking the type of `children` in the parent component). See [caveats](https://TODO) for more info on use-cases.
+- `Disguise` - a React components used when a React component has a strict parent-child relationship (e.g. checking the type of `children` in the parent component).
